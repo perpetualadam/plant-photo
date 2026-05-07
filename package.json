@@ -1,0 +1,14 @@
+{
+  "name": "plant-photo",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "services/*"
+  ],
+  "scripts": {
+    "mobile": "npm run start --workspace=mobile",
+    "bff": "npm run dev --workspace=bff",
+    "bff:build": "npm run build --workspace=bff"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "Plant Photo ID",
+    "slug": "plant-photo-id",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "mobile",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png",
+      "name": "Plant Photo ID",
+      "shortName": "PlantPhoto",
+      "description": "Identify plants and mushrooms with safety context and citations",
+      "themeColor": "#1b4332",
+      "backgroundColor": "#f1f8f4",
+      "display": "standalone",
+      "lang": "en"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow access to photos to identify plants, mushrooms, and insects.",
+          "cameraPermission": "Allow the camera to capture specimens for identification."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

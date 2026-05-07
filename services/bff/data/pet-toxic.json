@@ -1,0 +1,113 @@
+{
+  "plants": [
+    {
+      "names": ["nerium oleander"],
+      "toxicToPets": true,
+      "notes": "Cardiac glycosides; highly toxic if ingested by dogs or cats."
+    },
+    {
+      "names": ["digitalis purpurea"],
+      "toxicToPets": true,
+      "notes": "Foxglove; cardiac arrhythmia risk in pets."
+    },
+    {
+      "names": ["convallaria majalis"],
+      "toxicToPets": true,
+      "notes": "Lily of the valley; cardiac effects in pets."
+    },
+    {
+      "names": ["taxus baccata", "taxus"],
+      "toxicToPets": true,
+      "notes": "Yew; taxine toxicity — can be fatal for dogs."
+    },
+    {
+      "names": ["rhododendron ponticum", "rhododendron"],
+      "toxicToPets": true,
+      "notes": "Many Rhododendron species contain grayanotoxins; pets can become seriously ill."
+    },
+    {
+      "names": ["azalea"],
+      "toxicToPets": true,
+      "notes": "Related to rhododendrons; serious GI and cardiovascular signs in pets."
+    },
+    {
+      "names": ["cycas revoluta"],
+      "toxicToPets": true,
+      "notes": "Sago palm; liver failure risk in dogs."
+    },
+    {
+      "names": ["dieffenbachia seguine", "dieffenbachia"],
+      "toxicToPets": true,
+      "notes": "Dumb cane; oral irritation and swelling."
+    },
+    {
+      "names": ["philodendron hederaceum", "philodendron"],
+      "toxicToPets": true,
+      "notes": "Common houseplant; calcium oxalate crystals irritate mouth and GI."
+    },
+    {
+      "names": ["lilium", "lilium candidum"],
+      "toxicToPets": true,
+      "notes": "True lilies are especially dangerous to cats; can cause kidney failure."
+    },
+    {
+      "names": ["hemerocallis", "hemerocallis fulva"],
+      "toxicToPets": true,
+      "notes": "Daylilies are toxic to cats even in small amounts."
+    },
+    {
+      "names": ["euphorbia pulcherrima", "poinsettia"],
+      "toxicToPets": true,
+      "notes": "Often causes mild GI upset in pets; severity varies—confirm ID and contact a vet if ingested."
+    },
+    {
+      "names": ["ricinus communis"],
+      "toxicToPets": true,
+      "notes": "Castor bean; ricin is extremely dangerous."
+    },
+    {
+      "names": ["aesculus hippocastanum"],
+      "toxicToPets": true,
+      "notes": "Horse chestnut; GI and neurologic signs in dogs."
+    },
+    {
+      "names": ["colchicum autumnale"],
+      "toxicToPets": true,
+      "notes": "Autumn crocus (not a true crocus); severe multi-organ toxicity."
+    }
+  ],
+  "mushrooms": [
+    {
+      "names": ["amanita phalloides", "death cap"],
+      "toxicToPets": true,
+      "notes": "Potentially fatal amatoxins for humans and animals — emergency care if ingested."
+    },
+    {
+      "names": ["amanita muscaria"],
+      "toxicToPets": true,
+      "notes": "Neurotoxic; can affect pets — treat as an emergency if ingestion is suspected."
+    },
+    {
+      "names": ["gyromitra esculenta"],
+      "toxicToPets": true,
+      "notes": "Contains toxic compounds; not safe for people or pets."
+    }
+  ],
+  "insects": [
+    {
+      "names": ["lytta vesicatoria", "spanish fly", "blister beetle"],
+      "toxicToPets": true,
+      "notes": "Blister beetles contain cantharidin; ingestion can injure the GI tract and urinary system in pets."
+    },
+    {
+      "names": ["danaus plexippus", "monarch butterfly"],
+      "toxicToPets": true,
+      "notes": "Larvae sequester cardenolides; eating caterpillars or adults can be risky for cats."
+    },
+    {
+      "names": ["pine processionary", "thaumetopoea pityocampa"],
+      "toxicToPets": true,
+      "notes": "Processionary caterpillars have urticating hairs; serious reactions in pets and people."
+    }
+  ]
+}
